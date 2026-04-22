@@ -16,9 +16,16 @@ public class RemoveElement {
 
 
     public static void main(String[] args) {
-        int nums[] = {0,1,2,2,3,0,4,2};
-        int val = 2;
+        int nums[] = {0,1,0,2,3,3,0,4,0};
+        int val = 0;
 
         System.out.println(removeElement(nums, val));
+
+        // int res = removeElement(nums, val);
+
+        // System.out.println(res);
+        // for(int i = 0; i < res; i++){
+        //     System.out.print(nums[i] + " ");
+        // }
     }
 }
